@@ -236,16 +236,17 @@ export const projects: Project[] = [
     title: 'Booking Calendar System',
     description:
       'A redesigned calendar app with enhanced features, modern UI, and improved performance. Built for scalability and future growth. Also done to compare a react calender to the Vue version that was built.',
+    alert: 'May not work now since it has not been maintained recently.',
     role: '',
     technologies: ['React', 'TypeScript', 'Tailwind CSS', 'Vite', 'Supabase'],
     image: '/bookingsystemv2.png',
-    demoUrl: 'https://www.famcaly.com/',
+    demoUrl: 'https://booking-client-nu.vercel.app/',
   },
   {
     id: 'our-pets',
     title: 'Our Pets',
     description:
-      'A redesigned calendar app with enhanced features, modern UI, and improved performance. Built for scalability and future growth.',
+      'A mobile app for managing and tracking pets, including their health records, appointments, and activities.',
     role: '',
     technologies: [
       'Expo',
