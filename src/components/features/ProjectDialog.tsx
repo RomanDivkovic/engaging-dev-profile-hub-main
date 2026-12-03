@@ -10,7 +10,7 @@ import {
   AlertDialogTitle,
 } from '@/components/ui/feedback/alert-dialog'
 import { Button } from '@/components/ui/interactive/button'
-import { Eye, AlertTriangle } from 'lucide-react'
+import { Eye, AlertTriangle, Download } from 'lucide-react'
 import TechStack from '../common/TechStack'
 import { Project } from '@/data/projects'
 import ProjectSourceActions from './ProjectSourceActions'
@@ -103,7 +103,7 @@ const ProjectDialog = ({ project, isOpen, onClose }: ProjectDialogProps) => {
               </div>
             </div>
 
-            <div className="flex flex-col sm:flex-row gap-3 pt-4">
+            <div className="flex flex-col sm:flex-row sm:flex-wrap gap-3 pt-4">
               {project.demoUrl && (
                 <Button
                   variant="default"
@@ -114,6 +114,17 @@ const ProjectDialog = ({ project, isOpen, onClose }: ProjectDialogProps) => {
                   View Live Demo
                 </Button>
               )}
+              {project.storeLinks?.map((store) => (
+                <Button
+                  key={store.url}
+                  variant="default"
+                  className="flex-1"
+                  onClick={(e) => handleInteraction(e, store.url)}
+                >
+                  <Download className="mr-2 h-4 w-4" />
+                  {store.label}
+                </Button>
+              ))}
               <ProjectSourceActions
                 title={project.title}
                 githubUrl={project.githubUrl}

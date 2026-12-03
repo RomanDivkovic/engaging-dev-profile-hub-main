@@ -19,13 +19,14 @@ export interface Project {
     upgradeLabel: string
     stayLabel: string
   }
+  storeLinks?: { label: string; url: string }[]
   featured?: boolean
 }
 
 export const projects: Project[] = [
   {
     id: 'basketball-manager',
-    title: 'Basketball Manager',
+    title: 'Basketball Manager: BM26',
     description:
       'A basketball management game centred on starting a basketball coaching career. Built with Expo and TypeScript, with local, on-device persistence using AsyncStorage.',
     role: 'I helped a startup get up and running with its basketball management app, using Expo and TypeScript to build the coaching-career experience and local persistence with AsyncStorage.',
@@ -36,6 +37,12 @@ export const projects: Project[] = [
     ],
     image: '/basketball-manager.jpg',
     demoUrl: 'https://basketballmanager.se',
+    storeLinks: [
+      {
+        label: 'Microsoft Store',
+        url: 'https://apps.microsoft.com/store/detail/9P228R9GGM37?cid=DevShareMCLPCB',
+      },
+    ],
     privateSource: true,
     alert:
       'Currently in development. Uses AsyncStorage for local persistence; no SQL database currently.',
@@ -54,8 +61,22 @@ export const projects: Project[] = [
       'Coaching-career progression',
     ],
     image: '/Basketball Playbook BM Icon.png',
+    storeLinks: [
+      {
+        label: 'Mac App Store',
+        url: 'https://apps.apple.com/se/app/basketball-manager-26/id6835206448?platform=mac',
+      },
+      {
+        label: 'iPhone & iPad App Store',
+        url: 'https://apps.apple.com/se/app/basketball-manager-26/id6835206448',
+      },
+      {
+        label: 'Microsoft Store',
+        url: 'https://apps.microsoft.com/store/detail/9P228R9GGM37?cid=DevShareMCLPCB',
+      },
+    ],
     privateSource: true,
-    alert: 'In development. Source code is private; no public demo is currently available.',
+    alert: 'Basketball Manager is available on the App Store and Microsoft Store.',
   },
   {
     id: 'localis-ai',
